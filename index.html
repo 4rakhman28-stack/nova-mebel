@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Mebel — мебель на заказ в Костанае</title>
+<meta name="description" content="Nova Mebel Костанай: кухни, шкафы, прихожие и мебель на заказ по вашим размерам.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0f10;--card:#17171a;--gold:#c9a96e;--text:#ece9e4;--muted:#9a968f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:.3s}
+header.s{background:rgba(15,15,16,.9);backdrop-filter:blur(10px)}
+nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.2em}
+.brand img{width:44px;height:44px;border-radius:50%}
+nav ul{display:flex;gap:32px;list-style:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+nav ul a:hover{color:var(--gold)}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;
+background:linear-gradient(180deg,rgba(10,10,11,.65),rgba(10,10,11,.45) 50%,rgba(15,15,16,1)),url(img/living.jpg) center 40%/cover no-repeat fixed}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(44px,7vw,92px);line-height:1.05;margin:18px 0 24px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.tag{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}
+.hero p{max-width:520px;color:#d4d0c9;font-weight:300;font-size:18px;margin-bottom:38px}
+.btn{display:inline-block;padding:16px 36px;border:1px solid var(--gold);font-size:13px;letter-spacing:.15em;text-transform:uppercase;transition:.3s;margin-right:12px}
+.btn.f{background:var(--gold);color:#111}
+.btn:hover{background:var(--gold);color:#111}.btn.f:hover{background:transparent;color:var(--gold)}
+section{padding:110px 0}
+h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.5vw,54px);margin:10px 0 50px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:var(--card);padding:36px 30px;border:1px solid #232327;transition:.3s}
+.card:hover{border-color:var(--gold);transform:translateY(-6px)}
+.card b{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:34px;font-weight:500}
+.card h3{font-weight:500;font-size:18px;margin:8px 0}
+.card p{color:var(--muted);font-size:14px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.gal div{background-size:cover;background-position:center;position:relative;overflow:hidden;cursor:pointer}
+.gal div::after{content:attr(data-t);position:absolute;inset:auto 0 0;padding:30px 18px 14px;font-size:13px;letter-spacing:.1em;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:.3s}
+.gal div:hover::after{opacity:1}
+.gal div{transition:.5s}.gal div:hover{filter:brightness(1.12)}
+.g1{grid-column:span 2;grid-row:span 2}.g4{grid-row:span 2}.g5{grid-column:span 2}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about img{width:100%;height:480px;object-fit:cover}
+.about p{color:#c4c0b9;font-weight:300;margin-bottom:18px}
+.nums{display:flex;gap:40px;margin-top:30px}
+.nums b{display:block;font-family:'Cormorant Garamond',serif;font-size:44px;color:var(--gold);font-weight:500;line-height:1}
+.nums span{font-size:12px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.contact{background:var(--card);text-align:center}
+.contact h2{margin-bottom:20px}
+.contact p{color:var(--muted);margin-bottom:34px}
+footer{padding:28px 0;text-align:center;font-size:12px;color:var(--muted);letter-spacing:.1em}
+@media(max-width:800px){
+nav ul{display:none}.about{grid-template-columns:1fr}.about img{height:320px}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.g1{grid-column:span 2}.g5{grid-column:span 2}
+.hero{background-attachment:scroll}.btn{margin-bottom:12px}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<header id="h"><div class="wrap"><nav>
+<a href="#top" class="brand"><img src="img/logo.png" alt="NM">NOVA MEBEL</a>
+<ul><li><a href="#services">Услуги</a></li><li><a href="#works">Работы</a></li><li><a href="#about">О нас</a></li><li><a href="#contact">Контакты</a></li></ul>
+</nav></div></header>
+
+<div class="hero" id="top"><div class="wrap">
+<div class="tag">Костанай · Мебель на заказ</div>
+<h1>Мебель, созданная<br>под ваш <em>интерьер</em></h1>
+<p>Кухни, шкафы, прихожие и мебель для бизнеса — от замера до установки. Стильно, функционально, точно по размерам.</p>
+<a class="btn f" href="#contact">Заказать проект</a><a class="btn" href="#works">Наши работы</a>
+</div></div>
+
+<section id="services"><div class="wrap">
+<div class="tag">Что мы делаем</div><h2>Услуги</h2>
+<div class="grid3">
+<div class="card"><b>01</b><h3>Кухни на заказ</h3><p>Современные кухни под ваши размеры, с продуманной эргономикой и качественной фурнитурой.</p></div>
+<div class="card"><b>02</b><h3>Шкафы и прихожие</h3><p>Встроенные и корпусные шкафы, гардеробные, прихожие с вешалками и банкетками.</p></div>
+<div class="card"><b>03</b><h3>Гостиные и ТВ-зоны</h3><p>Витрины, тумбы, стеновые панели с декором и подсветкой.</p></div>
+<div class="card"><b>04</b><h3>Ванные и коммерция</h3><p>Влагостойкие тумбы, детская и офисная мебель, мебель для магазинов и ресепшн.</p></div>
+</div></div></section>
+
+<section id="works" style="padding-top:0"><div class="wrap">
+<div class="tag">Портфолио</div><h2>Наши работы</h2>
+<div class="gal">
+<div class="g1" data-t="Гостиная · ТВ-зона" style="background-image:url(img/living.jpg)"></div>
+<div data-t="Прихожая" style="background-image:url(img/hall.jpg)"></div>
+<div class="g4" data-t="Прихожая · дерево" style="background-image:url(img/wood.jpg)"></div>
+<div data-t="Ванная · тумба" style="background-image:url(img/bath.jpg)"></div>
+<div class="g5" data-t="Торговое оборудование" style="background-image:url(img/shop.jpg)"></div>
+<div class="g5" data-t="Ресепшн" style="background-image:url(img/desk.jpg);background-position:center 60%"></div>
+</div></div></section>
+
+<section id="about" style="padding-top:0"><div class="wrap about">
+<img src="img/wood.jpg" alt="Работа Nova Mebel">
+<div>
+<div class="tag">О компании</div><h2>Nova Mebel</h2>
+<p>Мы производим мебель на заказ в Костанае: от идеи и 3D-проекта до монтажа в вашем доме. Работаем с качественными материалами и вниманием к деталям.</p>
+<p>Каждый проект уникален — подбираем фасады, фурнитуру и подсветку под ваш стиль и бюджет.</p>
+<div class="nums"><div><b>100%</b><span>По вашим размерам</span></div><div><b>3D</b><span>Проект заранее</span></div><div><b>★</b><span>Монтаж включён</span></div></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div class="tag">Связаться</div>
+<h2>Обсудим ваш проект?</h2>
+<p>Напишите нам в Instagram — ответим и рассчитаем стоимость.</p>
+<a class="btn f" href="https://www.instagram.com/nova_mebel_kostanay" target="_blank">@nova_mebel_kostanay</a>
+<a class="btn" href="tel:+77051261258">+7 (705) 126-12-58</a>
+<p style="margin:34px 0 0">📍 г. Костанай, ул. Победы, 49А (район Центрального рынка)</p>
+</div></section>
+
+<footer>© 2026 NOVA MEBEL · КОСТАНАЙ</footer>
+<script>
+const h=document.getElementById('h');
+addEventListener('scroll',()=>h.classList.toggle('s',scrollY>50));
+</script>
+</body>
+</html>
